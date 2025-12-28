@@ -6,7 +6,7 @@ Sample solution for the [github-user-activity](https://roadmap.sh/projects/githu
 Clone the repository and run the following command:
 
 ```bash
-git clone https://github.com/kamranahmedse/github-user-activity.git
+git clone https://github.com/iprinceraj/github-user-activity.git
 cd github-user-activity
 ```
 
